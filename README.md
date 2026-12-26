@@ -15,9 +15,9 @@ Training yang dilaporkan memakai YOLO26n pretrained selama 100 epoch, ukuran inp
 
 mAP@50–95 test per kelas: Resistor 0,1086; Capacitor 0,1657; IC 0,4957; Diode 0,0608; LED 0,2279; Connector 0,2024. Angka ini berasal dari artefak eksperimen yang disertakan pada folder `evaluasi/`.
 
-![Grafik training asli](evaluasi/hasil_ultralytics_training/results.svg)
+![Grafik training asli](evaluasi/pcb_transfer_learning/results.svg)
 
-![Confusion matrix test asli](evaluasi/hasil_ultralytics_test/confusion_matrix.svg)
+![Confusion matrix test asli](evaluasi/pcb_transfer_learning/confusion_matrix.svg)
 
 ## Kelas yang dideteksi
 
