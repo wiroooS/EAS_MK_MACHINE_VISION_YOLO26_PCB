@@ -1,0 +1,12 @@
+path: C:\yolo26\pcb_components\datasets\pcb_components_6class
+train: images/train
+val: images/val
+test: images/test
+nc: 6
+names:
+- Resistor
+- Capacitor
+- IC
+- Diode
+- LED
+- Connector

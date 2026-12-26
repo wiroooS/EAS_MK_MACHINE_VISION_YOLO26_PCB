@@ -1,0 +1,62 @@
+{
+  "project_title": "Deteksi dan Klasifikasi Komponen Elektronik pada PCB Menggunakan YOLO26",
+  "dataset_source": "https://huggingface.co/datasets/ParsaVictor/pcb-component-detection",
+  "dataset_license_note": "Research/educational/internal engineering use; lihat LICENSE.md sumber.",
+  "selected_checkpoint": "transfer_learning",
+  "weights": "C:\\yolo26\\pcb_components\\runs\\pcb_transfer_learning\\weights\\best.pt",
+  "class_names": [
+    "Resistor",
+    "Capacitor",
+    "IC",
+    "Diode",
+    "LED",
+    "Connector"
+  ],
+  "class_map50_95": {
+    "Resistor": 0.10861659336364797,
+    "Capacitor": 0.16574655911759423,
+    "IC": 0.4956917849277547,
+    "Diode": 0.06082647511816097,
+    "LED": 0.22788891359129376,
+    "Connector": 0.2023508896124635
+  },
+  "split_summary": {
+    "train": {
+      "images": 3005,
+      "objects": 71388,
+      "missing_labels": 0
+    },
+    "val": {
+      "images": 321,
+      "objects": 7579,
+      "missing_labels": 0
+    },
+    "test": {
+      "images": 292,
+      "objects": 8656,
+      "missing_labels": 0
+    }
+  },
+  "test_metrics": {
+    "Precision": 0.43037294451654523,
+    "Recall": 0.5141733774347206,
+    "mAP@50": 0.39574066593629736,
+    "mAP@50-95": 0.21018686928848587
+  },
+  "validation_candidates": {
+    "transfer_learning": {
+      "weights": "C:\\yolo26\\pcb_components\\runs\\pcb_transfer_learning\\weights\\best.pt",
+      "precision": 0.5007909113776845,
+      "recall": 0.5403953610656905,
+      "mAP50": 0.49419918354440817,
+      "mAP50_95": 0.2823839168430714
+    }
+  },
+  "model_base": "yolo26n.pt",
+  "imgsz": 640,
+  "epochs_requested": 100,
+  "patience": 50,
+  "batch": 2,
+  "workers": 0,
+  "device": "cpu"
+}
